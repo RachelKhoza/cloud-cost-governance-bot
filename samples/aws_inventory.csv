@@ -1,0 +1,5 @@
+provider,resource_id,name,resource_type,region,owner,cost_center,environment,monthly_cost,monthly_budget,last_seen_days,public_access
+aws,i-0ab11122233344455,prod-worker-01,ec2,eu-west-1,platform-team,cc-1201,prod,410,600,3,false
+aws,i-0de99988877766655,old-batch-runner,ec2,eu-west-1,data-team,cc-2204,dev,78,100,31,false
+aws,arn:aws:s3:::prod-public-logs,prod-public-logs,s3_bucket,eu-west-1,,cc-2204,prod,25,40,1,true
+aws,arn:aws:rds:eu-west-1:111122223333:db:reporting,reporting-db,rds,eu-west-1,analytics-team,cc-3309,prod,880,900,2,false

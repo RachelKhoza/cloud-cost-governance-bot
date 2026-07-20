@@ -1,0 +1,5 @@
+provider,resource_id,name,resource_type,region,owner,cost_center,environment,monthly_cost,monthly_budget,last_seen_days,public_access
+azure,/subscriptions/demo/resourceGroups/rg-prod/providers/Microsoft.Compute/virtualMachines/payments-api,vm-payments-api,virtual_machine,westeurope,platform-team,cc-1201,prod,620,700,2,false
+azure,/subscriptions/demo/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/dev-runner,vm-dev-runner,virtual_machine,westeurope,,cc-1201,dev,180,150,21,false
+azure,/subscriptions/demo/resourceGroups/rg-data/providers/Microsoft.Storage/storageAccounts/datadrop,stordatadrop,storage_account,westeurope,,cc-2204,prod,95,200,4,true
+azure,/subscriptions/demo/resourceGroups/rg-test/providers/Microsoft.DBforPostgreSQL/flexibleServers/test-db,pg-test-db,database,westeurope,qa-team,,qa,240,350,8,false

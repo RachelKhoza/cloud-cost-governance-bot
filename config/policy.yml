@@ -1,0 +1,14 @@
+required_tags:
+  - owner
+  - cost_center
+  - environment
+allowed_environments:
+  - dev
+  - test
+  - prod
+max_idle_days: 14
+budget_warning_percent: 80
+public_storage_requires_owner: true
+issue_labels:
+  - cloud-governance
+  - cost-drift

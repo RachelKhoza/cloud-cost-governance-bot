@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+*.pyc
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+reports/generated-governance-report.md
+reports/dry-run-issues.json

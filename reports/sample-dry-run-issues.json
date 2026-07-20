@@ -1,0 +1,18 @@
+[
+  {
+    "title": "[HIGH] aws public-storage: prod-public-logs",
+    "body": "Resource: `prod-public-logs`\nProvider: `aws`\nResource ID: `arn:aws:s3:::prod-public-logs`\nCategory: `public-storage`\n\nFinding:\nPublic storage is enabled without an owner value.\n\nRecommended action:\nAssign an owner, validate business need, and review public access settings.",
+    "labels": [
+      "cloud-governance",
+      "cost-drift"
+    ]
+  },
+  {
+    "title": "[MEDIUM] aws budget: reporting-db",
+    "body": "Resource: `reporting-db`\nProvider: `aws`\nResource ID: `arn:aws:rds:eu-west-1:111122223333:db:reporting`\nCategory: `budget`\n\nFinding:\nMonthly cost is 97.8% of the configured budget.\n\nRecommended action:\nReview sizing, reservation coverage, schedule, and owner approval.",
+    "labels": [
+      "cloud-governance",
+      "cost-drift"
+    ]
+  }
+]
